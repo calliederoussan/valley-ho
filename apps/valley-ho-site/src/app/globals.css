@@ -1,0 +1,7 @@
+@import "@valley-ho/ui/styles.css";
+@import "tailwindcss";
+
+body {
+  background: var(--color-surface-page);
+  color: var(--color-text-primary);
+}

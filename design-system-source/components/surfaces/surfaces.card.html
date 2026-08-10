@@ -1,0 +1,33 @@
+<!-- @dsCard group="Components" viewport="700x220" subtitle="Card + Dialog" name="Surfaces" -->
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;background:var(--surface-page);font-family:var(--font-body);padding:24px;}</style>
+</head><body>
+<div id="root"></div>
+<script type="text/babel">
+const { Card, Dialog, Button } = window.ValleyHo;
+function Demo() {
+  const [open, setOpen] = React.useState(false);
+  return (
+    <div style={{display:'flex', gap:16, alignItems:'flex-start'}}>
+      <Card>
+        <div style={{fontFamily:'var(--font-display)', fontStyle:'italic', fontSize:18, color:'var(--color-ink-500)', marginBottom:6}}>Field notes — 03</div>
+        <div style={{fontSize:13, color:'var(--text-muted)'}}>Keep the good stuff good.</div>
+      </Card>
+      <div>
+        <Button onClick={() => setOpen(true)}>Open dialog</Button>
+        <Dialog open={open} onClose={() => setOpen(false)} title="Delete field note?"
+          footer={<><Button variant="secondary" onClick={() => setOpen(false)}>Cancel</Button><Button onClick={() => setOpen(false)}>Delete</Button></>}>
+          This can't be undone.
+        </Dialog>
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+</script>
+</body></html>

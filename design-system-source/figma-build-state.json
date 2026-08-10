@@ -1,0 +1,43 @@
+{
+  "runId": "vh-ds-build-2026-08-09",
+  "fileKey": "AASONHaojzjEwHuChcgC6M",
+  "fileUrl": "https://www.figma.com/design/AASONHaojzjEwHuChcgC6M/Valley-Ho",
+  "phase": "complete",
+  "completedSteps": ["phase0", "phase1", "phase2", "phase3", "phase4"],
+  "entities": {
+    "collections": {
+      "Primitives": "VariableCollectionId:4:2",
+      "Color": "VariableCollectionId:4:3",
+      "Spacing": "VariableCollectionId:4:4",
+      "Typography": "VariableCollectionId:4:5"
+    },
+    "textStyleCount": 9,
+    "effectStyleCount": 1,
+    "componentsBuilt": [
+      "Button", "IconButton", "Badge", "Tag", "Toast", "Tooltip",
+      "Input", "Select", "Checkbox", "Radio", "Switch",
+      "Tabs", "Menu", "Card", "Dialog"
+    ],
+    "pages": [
+      "Cover", "Getting Started", "Foundations", "--- Components ---",
+      "--- Utilities ---", "Utilities", "Button", "IconButton", "Badge",
+      "Tag", "Toast", "Tooltip", "Input", "Select", "Checkbox", "Radio",
+      "Switch", "Tabs", "Menu", "Card", "Dialog", "Brand Assets"
+    ]
+  },
+  "scopeLocked": {
+    "components": ["Button", "IconButton", "Badge", "Tag", "Toast", "Tooltip", "Input", "Select", "Checkbox", "Radio", "Switch", "Tabs", "Menu", "Card", "Dialog"]
+  },
+  "notes": [
+    "Existing Page 1 (Claude Design scratch screenshots) left untouched",
+    "No usable component libraries subscribed — building from scratch",
+    "Fraunces has no weight-500 instance; substituted plain Italic (regular weight)",
+    "Spacing rationalized to a clean 4px scale rather than literal ad hoc component padding values",
+    "Added non-italic Display/XL, Display/LG, Display/MD text style alternates (Fraunces Regular) alongside the italic set, per user request",
+    "Added dark/inverse semantic color tokens: color/surface/inverse, color/text/inverse-primary, color/text/inverse-muted, color/border/inverse-subtle — documented as swatches + an applied dark-panel example in Foundations, and bound to the existing Cover page treatment",
+    "Brand assets (mark.svg, contour-motif.svg, topo-tile.svg) imported on a new 'Brand Assets' page, recolored from currentColor to ink/500 variable binding",
+    "All 15 scoped components built with variant sets covering documented states (default/hover/disabled, tones, etc.), each on its own page with a documentation header",
+    "Known gotchas handled throughout: resize() resets sizing modes (always re-set HUG/FILL after resize); setBoundVariableForPaint requires the authored RGB to match the real variable value or renders show the fallback color; diagonal icons need vector paths (rotated rectangles rotate around the wrong pivot)",
+    "Not done: formal Code Connect mappings to a real codebase (no repo connected in this session); could be added later if/when app code exists to map against"
+  ]
+}

@@ -1,0 +1,5 @@
+/* font @import must stay first: CSS requires all @import rules to precede
+   every other rule in the final bundled stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,20,500;1,20,500&family=Inter:wght@400;500;600&display=swap');
+@import "./tokens/colors.css";
+@import "./tokens/typography.css";

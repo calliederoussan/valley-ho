@@ -1,0 +1,31 @@
+<!-- @dsCard group="Components" viewport="700x220" subtitle="Button + IconButton variants" name="Actions" -->
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;background:var(--surface-card);font-family:var(--font-body);padding:24px;}</style>
+</head><body>
+<div id="root"></div>
+<script type="text/babel">
+const { Button, IconButton } = window.ValleyHo;
+function Demo() {
+  return (
+    <div style={{display:'flex', flexDirection:'column', gap:16}}>
+      <div style={{display:'flex', gap:12, alignItems:'center'}}>
+        <Button variant="primary">Book a call</Button>
+        <Button variant="secondary">See our work</Button>
+        <Button variant="ghost">Learn more &rarr;</Button>
+        <Button variant="primary" disabled>Disabled</Button>
+      </div>
+      <div style={{display:'flex', gap:12, alignItems:'center'}}>
+        <IconButton ariaLabel="Add" variant="primary" icon={<svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" strokeWidth="1.5" fill="none"><path d="M7 1v12M1 7h12"/></svg>} />
+        <IconButton ariaLabel="Close" variant="secondary" icon={<svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" strokeWidth="1.4"><path d="M1 1l10 10M11 1L1 11"/></svg>} />
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+</script>
+</body></html>

@@ -1,0 +1,59 @@
+/*
+ * Valley Ho' color tokens. Declared inside `@theme` (Tailwind v4) so each
+ * `--color-*` variable is both a plain CSS custom property (used by
+ * component inline styles) and a generated Tailwind utility, e.g.
+ * `--color-ink-500` -> `bg-ink-500` / `text-ink-500` / `border-ink-500`.
+ */
+@theme {
+  --color-sage-50: #F9F8F3;
+  --color-sage-100: #F4F2E9;
+  --color-sage-200: #E4E1D3;
+  --color-sage-300: #D3CFB9;
+  --color-sage-400: #BDB89C;
+
+  --color-ink-100: #EDF0EE;
+  --color-ink-200: #C7D0C9;
+  --color-ink-300: #93A296;
+  --color-ink-400: #5D7364;
+  --color-ink-500: #1F3327;
+  --color-ink-600: #172619;
+  --color-ink-700: #0F1A11;
+
+  --color-moss-100: #F1F3E6;
+  --color-moss-200: #DCE2BE;
+  --color-moss-300: #C0CD8C;
+  --color-moss-400: #A0B85A;
+  --color-moss-500: #7FA33E;
+  --color-moss-600: #648232;
+  --color-moss-700: #4A6025;
+
+  --color-clay-100: #F4D8CB;
+  --color-clay-200: #E2A184;
+  --color-clay-300: #CC6C46;
+  --color-clay-400: #B34922;
+  --color-clay-500: #A0300E;
+  --color-clay-600: #7E250B;
+  --color-clay-700: #5B1B08;
+
+  /* semantic aliases */
+  --color-surface-page: var(--color-sage-200);
+  --color-surface-card: var(--color-sage-100);
+  --color-border-subtle: rgba(31, 51, 39, 0.12);
+  --color-text-primary: var(--color-ink-500);
+  --color-text-muted: #3A3826;
+  --color-text-label: var(--color-moss-500);
+  --color-accent-primary: var(--color-moss-500);
+  --color-accent-secondary: var(--color-clay-500);
+}
+
+/* short aliases kept for parity with the original brand-asset pages */
+:root {
+  --surface-page: var(--color-surface-page);
+  --surface-card: var(--color-surface-card);
+  --border-subtle: var(--color-border-subtle);
+  --text-primary: var(--color-text-primary);
+  --text-muted: var(--color-text-muted);
+  --text-label: var(--color-text-label);
+  --accent-primary: var(--color-accent-primary);
+  --accent-secondary: var(--color-accent-secondary);
+}
